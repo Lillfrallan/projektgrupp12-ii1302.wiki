@@ -1,6 +1,6 @@
 # Welcome to the Projektgrupp12-II1302 wiki!
 
-* **Projektplanering**(projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget) (_ProjektLedare_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/Projektplanering)
+* **Projektplanering**(projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget) (_Projektledare_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/Projektplanering)
 * **Vision**(_Kundansvarig_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/Vision)
 * **Krav**(_Kundansvarig_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/Krav)
 * **Arkitektur**(_Arkitekt_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/Arkitektur)
