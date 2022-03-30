@@ -14,7 +14,7 @@ Beslut som:
 ***Vecka 2 - Förberedelse**
 1. Hur kommer våran tidsplanering att se ut.
 2. Skapa och fylla i alla dokument som kommer användas i projektet.
-3. Use case, lucid chart, github, MoSCoW
+3. Use case, lucid chart, github, MoSCoW, projektdefenition, visionsdokument
 
 ***Vecka 3->5  - Etablerimg/utforskning**
 1. Bestämma vad för hårdvara vi behöver samt köpa/beställa det.
