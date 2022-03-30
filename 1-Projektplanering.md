@@ -33,7 +33,7 @@ Beslut som:
  Vårat mål i detta projekt är att alla medlemmar ska ta del av alla områden. Men varje område har någon som är huvudansvarig vilket innebär att personen ansvarar för att området görs på rätt sätt samt hur det ska göras.
 
 * Projektledare - Malcolm Liljedahl
-* Kundansvarig - Nahom Kilfe Solomon
+* Kundansvarig - Nahom Kifle Solomon
 * Arkitekt - Robin Fransson
 * Utvecklare - Maximilian Petersson
 * Testare - Anders Bager Björzén
