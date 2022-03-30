@@ -3,6 +3,8 @@ projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget
 **Projektfaser:**
 Projektet är uppdelat i olika perioder vilket kan ses som iterativa sprintar på en vecka.
 
+![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/Wiki-files/gantt.png)
+
 ***Vecka 1 - Uppstart**
 Beslut som: 
 1. Vad för sorts projekt vi ska göra?  
