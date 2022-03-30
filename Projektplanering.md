@@ -1,7 +1,34 @@
 projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget
 
+**Projektfaser:**
+Projektet är uppdelat i olika perioder vilket kan ses som iterativa sprintar på en vecka.
+
+***Vecka 1 - Uppstart**
+Beslut som: 
+1. Vad för sorts projekt vi ska göra?  
+2. Hur vi ska göra det? 
+3. Vilka färdigheter besitter medlemmarna i gruppen på?
+
+***Vecka 2 - Förberedelse**
+1. Hur kommer våran tidsplanering att se ut.
+2. Skapa och fylla i alla dokument som kommer användas i projektet.
+3. Use case, lucid chart, github, MoSCoW
+
+***Vecka 3->5  - Etablerimg/utforskning**
+1. Bestämma vad för hårdvara vi behöver samt köpa/beställa det.
+2. Gör programmeringsuppdelning, vem skriver vilken kod?
+3. Hur skall vi hantera github
+
+***Vecka 5->9 - Konstruktion**
+1. Programmering
+2. Testning
+3. Hårdvarubyggande
+
+***Vecka 9->11  Avslut/rapport**
+1. Skriva klart alla rapporter och dokumment som ska in innan kursavslut.
+
 **Roller:**
- Vårat mål i detta projekt är att alla medlemmar ska ta del av alla områden. Men varje område har någon som är huvudansvarig och det är detta rollen innebär.
+ Vårat mål i detta projekt är att alla medlemmar ska ta del av alla områden. Men varje område har någon som är huvudansvarig vilket innebär att personen ansvarar för att området görs på rätt sätt samt hur det ska göras.
 
 * Projektledare - Malcolm Liljedahl
 * Kundansvarig - Nahom Kilfe Solomon
