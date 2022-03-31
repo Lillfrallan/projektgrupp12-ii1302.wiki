@@ -1,5 +1,5 @@
 # Design och Utveckling
-* Koden utvecklas i C/C++ med ramverket [https://www.mingw-w64.org/](https://www.mingw-w64.org/)
+* Koden utvecklas i C/C++ med ramverket [https://www.mingw-w64.org/](https://www.mingw-w64.org/).
 * Alla programfiler i projektet ska skrivas på engelska. 
 * Varje metod ska kommenteras med ett block.  
 * Projektets github har följande struktur, en "master" gren, en "pre-master" gren och n antal "task" grenar. 
