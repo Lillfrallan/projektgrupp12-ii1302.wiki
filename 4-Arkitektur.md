@@ -1,1 +1,1 @@
-Hej på er!
+![UseCaseModel](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/Wiki-files/UseCase.png)
