@@ -5,5 +5,5 @@
 * **Krav**(_Kundansvarig_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/3-Krav)
 * **Arkitektur**(_Arkitekt_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/4-Arkitektur)
 * **Design-Utveckling-Implementation-Drift**(_Utvecklingsansvarig_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/5-Design-Utveckling-Implementation-Drift)
-* **Test**(_Testansvarig_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/Test)
+* **Test**(_Testansvarig_), [se länk](https://github.com/Lillfrallan/Projektgrupp12-II1302/wiki/6-Test)
 
