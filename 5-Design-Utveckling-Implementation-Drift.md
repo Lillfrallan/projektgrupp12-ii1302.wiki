@@ -10,10 +10,10 @@
 # Namn konventioner
 * .c och .h filer: Det första tecknet i namnet ska vara en bokstav och alla tecken ska vara små bokstäver och siffror, `mips.c`
 * Konstanter och macros i CAPS, `BUFFER_SIZE`
-* Funktioner på klassiskt c vis, this_is_a_function().
-* Pointers med små bokstäver, *foo.
-* Globala variabler med litet g framför, g_counter, g_global. 
-* Funtioner som inte bör kallas direkt, eller har oklara användsningsområden, _destroy_file(). 
+* Funktioner på klassiskt c vis, `this_is_a_function()`.
+* Pointers med små bokstäver, `*foo`.
+* Globala variabler med litet g framför, `g_counter`, `g_global`. 
+* Funktioner som inte bör kallas direkt, eller har oklara användsningsområden, `_destroy_file()`. 
 
  
 
