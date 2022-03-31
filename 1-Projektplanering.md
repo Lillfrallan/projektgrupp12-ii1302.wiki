@@ -1,6 +1,6 @@
 projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget
 
-**Projektfaser:**
+# **Projektfaser:**
 Projektet är uppdelat i olika perioder vilket kan ses som iterativa sprintar på en vecka.
 
 ![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/Wiki-files/gantt.png)
@@ -29,7 +29,7 @@ Beslut som:
 ***Vecka 9->11  Avslut/rapport**
 1. Skriva klart alla rapporter och dokumment som ska in innan kursavslut.
 
-**Roller:**
+# **Roller:**
  Vårat mål i detta projekt är att alla medlemmar ska ta del av alla områden. Men varje område har någon som är huvudansvarig vilket innebär att personen ansvarar för att området görs på rätt sätt samt hur det ska göras.
 
 * Projektledare - Malcolm Liljedahl
