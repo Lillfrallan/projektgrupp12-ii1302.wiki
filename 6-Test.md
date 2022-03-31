@@ -1,5 +1,4 @@
-# Mjukvarutestning 
 Den generella principen för testningen i detta projekt är att ny kod testas separat för att se till att den fyller sin funktion och inte kraschar under rimliga omständigheter. Om dessa krav fylls så kan ny kod få bli del av vår pre-master branch där vi testar den nya koden inte påverkar resten av programmet negativt. Om projektets pre-master branch anses vara tillräckligt stabil så kan denna sedan mergas med master branch.
 
-# Hårdvarutestning
+
 
