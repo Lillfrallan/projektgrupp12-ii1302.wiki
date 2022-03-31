@@ -1,4 +1,6 @@
-projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget
+# **Preliminärt Schema:
+
+![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/Wiki-files/project_schema.PNG)
 
 # **Projektfaser:**
 Projektet är uppdelat i olika perioder vilket kan ses som iterativa sprintar på en vecka.
