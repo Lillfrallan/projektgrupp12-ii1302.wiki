@@ -1,4 +1,4 @@
-# **Preliminärt Schema:
+# **Preliminärt Schema:**
 
 ![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/Wiki-files/project_schema.PNG)
 
