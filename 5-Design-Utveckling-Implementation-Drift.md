@@ -7,7 +7,7 @@
 * I "pre-master" grenen testas den nya implementationen i sin helhet innan den slås ihop med "master" grenen.
 * "master" grenen är en körbar version av projektet. Det förväntas att master grenen uppdateras varje/varannan vecka. 
 
-#Namn konventioner
+# Namn konventioner
 * .c och .h filer: Det första tecknet i namnet ska vara en bokstav och alla tecken ska vara små bokstäver och siffror, `mips.c`
 * Konstanter och macros i CAPS, `BUFFER_SIZE`
 * Funktioner på klassiskt c vis, this_is_a_function().
