@@ -39,3 +39,4 @@ Beslut som:
 * Arkitekt - Robin Fransson
 * Utvecklare - Maximilian Petersson
 * Testare - Anders Bager Björzén
+* Hållbarhetsansvarig - Alla i gruppen
