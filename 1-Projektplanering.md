@@ -4,7 +4,7 @@
 
 
 # **Status**
-![]()
+![](https://github.com/Lillfrallan/projektgrupp12-ii1302/blob/main/Wiki-files/alphastatecards.png)
 
 # **Projektfaser**
 Projektet är uppdelat i olika perioder vilket kan ses som iterativa sprintar på en vecka.
