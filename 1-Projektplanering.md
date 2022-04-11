@@ -3,7 +3,7 @@
 ![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/Wiki-files/project_schema.PNG)
 
 
-# **Status**
+# **Status** -uppdaterad(04/11-22)
 ![](https://github.com/Lillfrallan/projektgrupp12-ii1302/blob/main/Wiki-files/alphastatecards.png)
 
 # **Projektfaser**
