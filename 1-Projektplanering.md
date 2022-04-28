@@ -1,15 +1,15 @@
 # **Preliminärt Schema**
 
-![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/documents/project_schema.PNG)
+![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/docs/project_schema.PNG)
 
 
 # **Status** -uppdaterad(04/11-22)
-![](https://github.com/Lillfrallan/projektgrupp12-ii1302/blob/main/documents/alphastatecards.png)
+![](https://github.com/Lillfrallan/projektgrupp12-ii1302/blob/main/docs/alphastatecards.png)
 
 # **Projektfaser**
 Projektet är uppdelat i olika perioder vilket kan ses som iterativa sprintar på en vecka.
 
-![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/documents/gantt.png)
+![](https://github.com/Lillfrallan/Projektgrupp12-II1302/blob/main/docs/gantt.png)
 
 ***Vecka 1 - Uppstart**
 Beslut som: 
